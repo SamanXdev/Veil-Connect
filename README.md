@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="app/src/main/res/drawable/ic_veil_logo.png" width="120" alt="Veil Connect icon" />
+<img src="docs/icon-256.png" width="120" alt="Veil Connect icon" />
 
 # Veil Connect
 
