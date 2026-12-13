@@ -1,0 +1,65 @@
+# ------------------------------------------------------------------
+# Android / Gradle
+# ------------------------------------------------------------------
+*.iml
+.gradle/
+.kotlin/
+build/
+/app/build/
+/app/release/
+/app/debug/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# ------------------------------------------------------------------
+# Local configuration (machine-specific paths)
+# ------------------------------------------------------------------
+local.properties
+/local.properties
+
+# ------------------------------------------------------------------
+# Secrets and signing keys - NEVER commit these
+# ------------------------------------------------------------------
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+debug.keystore
+my-upload-key.jks
+keystore.properties
+key.properties
+signing.properties
+secrets.properties
+.env
+.env.*
+google-services.json
+GoogleService-Info.plist
+
+# ------------------------------------------------------------------
+# ------------------------------------------------------------------
+# Private release material - keep outside the repository
+# ------------------------------------------------------------------
+/Releases/
+Androidkeys/
+KEYSTORE-INFO.txt
+
+# ------------------------------------------------------------------
+# Build artifacts - put these in GitHub Releases instead
+# ------------------------------------------------------------------
+*.apk
+*.aab
+*.ap_
+*.dex
+*.hprof
+*.log
+*.sha256
+
+# ------------------------------------------------------------------
+# IDE / OS files
+# ------------------------------------------------------------------
+.idea/
+.DS_Store
+Thumbs.db
