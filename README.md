@@ -20,6 +20,23 @@ An open-source Android toolkit for discovering, testing, organizing, and managin
 
 ---
 
+## 📱 Screenshots
+
+<p align="center">
+  <a href="screenshots/01-home.png"><img src="screenshots/01-home.png" width="340" alt="Home screen" /></a>
+  <a href="screenshots/02-telegram-proxies.png"><img src="screenshots/02-telegram-proxies.png" width="340" alt="Telegram proxies screen" /></a>
+</p>
+<p align="center">
+  <a href="screenshots/03-v2ray-configs.png"><img src="screenshots/03-v2ray-configs.png" width="340" alt="V2Ray configurations screen" /></a>
+  <a href="screenshots/04-settings.png"><img src="screenshots/04-settings.png" width="340" alt="Settings screen" /></a>
+</p>
+<p align="center">
+  <a href="screenshots/05-themes.png"><img src="screenshots/05-themes.png" width="340" alt="Dark and light themes" /></a>
+  <a href="screenshots/06-languages.png"><img src="screenshots/06-languages.png" width="340" alt="English and Persian support" /></a>
+</p>
+
+---
+
 ## 📖 About
 
 Veil Connect is designed to make working with public proxy endpoints and V2Ray configurations easier through a single, practical Android application.
@@ -64,23 +81,6 @@ The signed release APK is available on the [Releases](https://github.com/SamanXd
 **Requirements:** Android 7.0 (API 24) or newer.
 
 > If an older build with the `com.aistudio...` package is installed, uninstall it before installing this version. The current package is `com.samanxdev.veilconnect`.
-
----
-
-## 📱 Screenshots
-
-<p align="center">
-  <a href="screenshots/01-home.png"><img src="screenshots/01-home.png" width="340" alt="Home screen" /></a>
-  <a href="screenshots/02-telegram-proxies.png"><img src="screenshots/02-telegram-proxies.png" width="340" alt="Telegram proxies screen" /></a>
-</p>
-<p align="center">
-  <a href="screenshots/03-v2ray-configs.png"><img src="screenshots/03-v2ray-configs.png" width="340" alt="V2Ray configurations screen" /></a>
-  <a href="screenshots/04-settings.png"><img src="screenshots/04-settings.png" width="340" alt="Settings screen" /></a>
-</p>
-<p align="center">
-  <a href="screenshots/05-themes.png"><img src="screenshots/05-themes.png" width="340" alt="Dark and light themes" /></a>
-  <a href="screenshots/06-languages.png"><img src="screenshots/06-languages.png" width="340" alt="English and Persian support" /></a>
-</p>
 
 ---
 
