@@ -26,10 +26,4 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 - Only user-added sources display their custom name.
 - Release builds are signed through environment variables rather than committed credentials.
 
-### Fixed
-
-- Removed unused AI Studio / Gemini / Firebase configuration and dependencies.
-- Corrected the launcher icon scaling in themed-icon mode.
-- Removed the "First Release" label from the version display.
-
 [1.0.0]: https://github.com/SamanXdev/Veil-Connect/releases/tag/v1.0.0
